@@ -1,5 +1,3 @@
-# Minha Clínica
-
 **Colaborador:**
 
 - Augusto Cezar Ribeiro Santana
